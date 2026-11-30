@@ -73,7 +73,7 @@ button:hover {
     line-height: 2vh;
 }
 
-#row1A button, #row2A button, #row3A button, #row4A button {
+#row1A button, #row2A button, #row3A button, #row4A button, #row5A button {
     min-width: 70vw;
     max-width: 70vw;
 }
@@ -195,6 +195,18 @@ button:hover {
 #Atitle {
     line-height: 0.75;
     text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
+        
+h3 {
+    font-size: 25px;
 }
 
 #f1 input:hover, #f2 input:hover , #f3 input:hover {
